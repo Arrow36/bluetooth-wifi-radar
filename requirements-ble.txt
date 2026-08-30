@@ -1,0 +1,8 @@
+bleak>=0.22,<2
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+manuf==1.1.5
+winrt-Windows.Devices.Bluetooth==3.2.1
+winrt-Windows.Devices.Enumeration==3.2.1
+winrt-Windows.Foundation==3.2.1
+winrt-Windows.Devices.Bluetooth.Rfcomm==3.2.1
