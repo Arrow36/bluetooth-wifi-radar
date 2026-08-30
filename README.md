@@ -2,6 +2,8 @@
 
 一款隐私优先的 Windows 本地无线信号可视化工具。它通过本机 Python 扫描器汇总附近的 Bluetooth LE 广播、经典蓝牙/已配对设备和 Wi-Fi 接入点，再在浏览器中以雷达与信息卡片呈现。
 
+![Bluetooth Wi-Fi Radar 雷达视图](docs/radar-overview.png)
+
 > 当前项目面向 Windows 10/11。扫描结果只在本机 `127.0.0.1` 接口与浏览器之间传递。
 
 ## 功能
